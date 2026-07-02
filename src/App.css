@@ -1,0 +1,164 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef6f4;
+  color: #12332f;
+}
+
+.app {
+  padding: 24px;
+}
+
+.header {
+  background: #004f48;
+  color: white;
+  padding: 18px 24px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.header p {
+  margin: 4px 0 0;
+  opacity: 0.85;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #b8ddd7;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 2px 8px rgba(0, 80, 70, 0.08);
+}
+
+.card h2,
+.card h3 {
+  margin-top: 0;
+  color: #00675f;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.metric {
+  background: #f5fbfa;
+  border: 1px solid #c9e7e2;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+
+.metric span {
+  display: block;
+  font-size: 13px;
+  color: #557;
+}
+
+.metric strong {
+  display: block;
+  font-size: 22px;
+  margin-top: 6px;
+  color: #004f48;
+}
+
+.badge {
+  display: inline-block;
+  background: #dff5ef;
+  color: #00675f;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.section {
+  margin-top: 18px;
+}
+
+.table-like {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.row {
+  background: #f7fbfa;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d7ebe7;
+}
+
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #004f48;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar a {
+  cursor: pointer;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.placeholder-chart {
+  height: 180px;
+  border: 1px dashed #9ccfc7;
+  background: #f5fbfa;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00675f;
+  font-weight: bold;
+}
+
+.placeholder-chart.large {
+  height: 260px;
+}
